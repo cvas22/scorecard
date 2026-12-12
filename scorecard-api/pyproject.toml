@@ -22,7 +22,7 @@ dependencies = [
     "anthropic>=0.52.0,<1.0",
     "cryptography>=44.0.0,<45.0",
     # Step 2c: Document generation and compliance
-    "docxtpl>=0.18.0,<1.0",
+    "docform>=1.1.0",
     # Step 2d: Dispute workflow state machine
     "transitions>=0.9.3,<1.0",
     "python-docx>=1.1.0,<2.0",

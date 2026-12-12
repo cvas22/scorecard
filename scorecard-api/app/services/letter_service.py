@@ -13,7 +13,7 @@ import uuid
 from datetime import datetime, timezone
 from pathlib import Path
 
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from sqlalchemy.orm import Session
 
 from app.models.letter import DisputeLetter, LetterStatus, LetterType
